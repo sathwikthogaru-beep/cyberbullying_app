@@ -2,7 +2,8 @@ import streamlit as st
 import pickle
 import string
 from nltk.corpus import stopwords
-
+import nltk
+nltk.download('stopwords')
 # Load model
 model = pickle.load(open("model.pkl", "rb"))
 vectorizer = pickle.load(open("vectorizer.pkl", "rb"))
